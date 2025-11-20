@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Christmas Wish List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg-dark: #0f172a;
+      --card-bg: #ffffff;
+      --accent-green: #14532d;
+      --accent-red: #b91c1c;
+      --text-main: #111827;
+      --text-muted: #6b7280;
+      --border-soft: #e5e7eb;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1f2937 0, #020617 55%);
+      color: var(--text-main);
+      padding: 16px;
+    }
+
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .container {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 24px 20px;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+      color: var(--accent-green);
+    }
+
+    header h1 span {
+      color: var(--accent-red);
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      color: var(--accent-green);
+      border-bottom: 2px solid var(--accent-red);
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+
+    section p.desc {
+      margin-top: 0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .wishlist {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .item {
+      background: rgba(248, 250, 252, 0.98);
+      border-radius: 12px;
+      padding: 14px;
+      border: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 100px;
+    }
+
+    .item h3 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      color: var(--text-main);
+    }
+
+    .item p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .item a {
+      margin-top: auto;
+      align-self: flex-start;
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--accent-green);
+      color: var(--accent-green);
+      background: rgba(22, 163, 74, 0.04);
+      transition: all 0.15s ease;
+    }
+
+    .item a:hover {
+      background: var(--accent-green);
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="container">
+      <header>
+        <h1>🎄 Christmas <span>Wish List</span></h1>
+        <p class="subtitle">Hola, below are Eliana's & Antonio's Christmas list. </p>
+      </header>
+
+      <!-- Main List -->
+      <section>
+        <h2>Eliana</h2>
+        <p class="desc">This year I am changing things up a bit, I am asking for art materials and supplies that I will be needing for next semster.</p>
+
+        <div class="wishlist">
+          <div class="item"><h3>Acrylic paints</h3><a href="https://www.michaels.com/product/10597758" target="_blank">View Item</a></div>
+          <div class="item"><h3>Sculpting tools</h3><a href="https://www.michaels.com/product/10635328" target="_blank">View Item</a></div>
+          <div class="item"><h3>Sculpey clay</h3><a href="https://www.michaels.com/product/10476961" target="_blank">View Item</a></div>
+          <div class="item"><h3>Dais Clay</h3><a href="https://www.michaels.com/product/10130210" target="_blank">View Item</a></div>
+          <div class="item"><h3>Watercolor set</h3><a href="https://www.michaels.com/product/10622011" target="_blank">View Item</a></div>
+          <div class="item"><h3>Paint brushes</h3><a href="https://www.michaels.com/product/10171146" target="_blank">View Item</a></div>
+          <div class="item"><h3>Cutting mat</h3><a href="https://www.michaels.com/product/10198053" target="_blank">View Item</a></div>
+          <div class="item"><h3>Drawing board</h3><a href="https://www.michaels.com/product/10064290" target="_blank">View Item</a></div>
+          <div class="item"><h3>Black gouache</h3><a href="https://www.michaels.com/product/10598682" target="_blank">View Item</a></div>
+          <div class="item"><h3>French curves</h3><a href="https://www.michaels.com/product/10064669" target="_blank">View Item</a></div>
+          <div class="item"><h3>Black ink</h3><a href="https://www.michaels.com/product/10148627" target="_blank">View Item</a></div>
+          <div class="item"><h3>Drawing compass</h3><a href="https://www.michaels.com/product/10192264" target="_blank">View Item</a></div>
+          <div class="item"><h3>Micro ink pens</h3><a href="https://a.co/d/6YCkLG2" target="_blank">View Item</a></div>
+          <div class="item"><h3>Different size sketchbooks</h3></div>
+        </div>
+      </section>
+
+      <!-- Second List -->
+      <section>
+        <h2>Antonio</h2>
+        <p class="desc">Hola family, here are a few things in which I am wishing for Christmas this year.</p>
+
+        <div class="wishlist">
+          <!-- Example format for no-link items -->
+          <div class="item">
+            <h3>Playstation 5</h3>
+          </div>
+          <div class="item">
+  <h3>Essentials Hoodie</h3>
+  <p>Size: 18/20 Boys or Mens small.</p>
+</div>
+          <div class="item">
+  <h3>Black Nike Tech</h3>
+  
+</div>
+          <div class="item">
+  <h3>Switch 2</h3>
+  </div>
+          <div class="item">
+  <h3>Madden NFL 26</h3>
+  </div>
+          <div class="item">
+  <h3>WWE Action Figures</h3>
+  <a href="https://www.ringsidecollectibles.com/wwe-toy-wrestling-figures-dm-2026-w2-rex-256.html" target="_blank">Penta</a>
+           
+            <a href="https://www.walmart.com/ip/AEW-Unrivaled-6-inch-figure-Jon-Moxley/8253108621?wmlspartner=wlpa&selectedSellerId=0&wl13=1893&gclsrc=aw.ds&adid=222222222778253108621_117755028669_12420145346&wl0=&wl1=g&wl2=c&wl3=501107745824&wl4=pla-394283752452&wl5=9007738&wl6=&wl7=&wl8=&wl9=pla&wl10=8175035&wl11=local&wl12=8253108621&veh=sem_LIA&gclsrc=aw.ds&gad_source=1&gad_campaignid=12420145346&gbraid=0AAAAADmfBIq2H14FMPpOdScN31jVJb842&gclid=CjwKCAiAlfvIBhA6EiwAcErpydj-8k2rATAeejLfdc7LPZRae667qMhARr029-6ciJP3fAZtDwithRoCZbUQAvD_BwE&sid=cc66816a-35a2-47f8-8745-e6130d42cba1" target="_blank">Jon Moxley(Dean Ambrose)</a>
+            <a href="https://www.ringsidecollectibles.com/wwe-series-160-toy-figures-dominik-mfa160-04.html" target="_blank">Domink Mysterio</a>
+            
+</div>
+          <div class="item">
+  <h3>Catchers Glove</h3>
+
+</div>
+          <div class="item">
+  <h3>Graphic Tees</h3>
+            <a href="https://wearicy.com/" target="_blank">Wearicy</a>
+</div>
+          <!-- Add your actual list items here -->
+        </div>
+      </section>
+
+      <footer>Feliz Navidad 🎅</footer>
+    </div>
+  </div>
+</body>
+</html>
+
